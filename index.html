@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Md Abu Houraira Fahad — Computer Science & Engineering student and aspiring developer. Portfolio of projects, skills, and contact." />
+  <meta name="keywords" content="Abu Houraira Fahad, abuhouraira, CSE developer, Southeast University, Bangladesh developer" />
+  <meta name="author" content="Md Abu Houraira Fahad" />
+  <meta property="og:title" content="Abu Houraira — Developer Portfolio" />
+  <meta property="og:description" content="Computer Science student | Aspiring Developer | Portfolio" />
+  <meta property="og:type" content="website" />
+  <title>Abu Houraira — Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Animated background -->
+  <div class="bg-orbs">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+    <span class="orb orb-4"></span>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">
+        <span class="logo-bracket">&lt;</span>
+        <span class="logo-text">abuhouraira</span>
+        <span class="logo-bracket">/&gt;</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <p class="hello">Hello there 👋, I'm</p>
+        <h1 class="name">Md Abu Houraira <span class="grad-text">Fahad</span></h1>
+        <h2 class="role">
+          <span class="role-prefix">I'm a </span>
+          <span class="typed" id="typed"></span>
+          <span class="cursor">|</span>
+        </h2>
+        <p class="tagline">
+          A passionate Computer Science & Engineering student at Southeast University,
+          building clean, modern and functional digital experiences.
+        </p>
+        <div class="hero-cta">
+          <a href="#contact" class="btn btn-primary">Get In Touch</a>
+          <a href="#about" class="btn btn-ghost">About Me ↓</a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://www.facebook.com/share/1HSYHNHT77/" target="_blank" rel="noopener" aria-label="Facebook" class="social fb"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg></a>
+          <a href="https://www.linkedin.com/in/abu-houraira-fahad-225a59381" target="_blank" rel="noopener" aria-label="LinkedIn" class="social li"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14zM8.34 18.34V9.67H5.67v8.67h2.67zM7 8.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zm11.34 9.84v-4.74c0-2.47-1.32-3.62-3.08-3.62-1.42 0-2.06.78-2.41 1.34V9.67h-2.67c.04.75 0 8.67 0 8.67h2.67v-4.84c0-.24.02-.48.09-.65.19-.48.62-.97 1.34-.97.95 0 1.33.72 1.33 1.77v4.69h2.73z"/></svg></a>
+          <a href="https://x.com/AbuFaHaD2158" target="_blank" rel="noopener" aria-label="Twitter / X" class="social tw"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          <a href="https://discord.gg/B5K8umkV" target="_blank" rel="noopener" aria-label="Discord" class="social dc"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.095 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.095 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg></a>
+          <a href="mailto:fahadabu564@gmail.com" aria-label="Email" class="social em"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg></a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <div class="photo-ring"></div>
+        <img src="assets/profile.jpg" alt="Md Abu Houraira Fahad" />
+        <div class="badge">
+          <span class="dot"></span>
+          Open to work
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">About <span class="grad-text">Me</span></h2>
+      <p class="section-sub">Get to know me a little better</p>
+
+      <div class="about-grid">
+        <div class="about-card glass">
+          <h3>Who am I?</h3>
+          <p>
+            I'm <strong>Md Abu Houraira Fahad</strong>, a Computer Science &amp; Engineering
+            student at Southeast University (Batch 65). I'm passionate about technology,
+            problem solving, and building things that actually help people.
+          </p>
+          <p>
+            Beyond coding, I'm comfortable with everyday productivity tools like
+            Microsoft Office, PowerPoint, Excel — and I'm always learning more. My goal
+            is to grow into a well-rounded software engineer with strong fundamentals
+            and a sharp eye for clean design.
+          </p>
+          <ul class="about-info">
+            <li><span>Name</span><strong>Md Abu Houraira Fahad</strong></li>
+            <li><span>DOB</span><strong>10 March 2003</strong></li>
+            <li><span>From</span><strong>Brahmanbaria, Bangladesh</strong></li>
+            <li><span>Living in</span><strong>West Rampura, Dhaka</strong></li>
+            <li><span>Student ID</span><strong>2023200000090</strong></li>
+          </ul>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card glass">
+            <div class="stat-num" data-target="3">0</div>
+            <div class="stat-label">Years at SEU</div>
+          </div>
+          <div class="stat-card glass">
+            <div class="stat-num" data-target="10">0</div>
+            <div class="stat-label">Projects in progress</div>
+          </div>
+          <div class="stat-card glass">
+            <div class="stat-num" data-target="2">0</div>
+            <div class="stat-label">GPA-5 achievements</div>
+          </div>
+          <div class="stat-card glass">
+            <div class="stat-num" data-target="100">0</div>
+            <div class="stat-label">% Willing to learn</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section alt">
+    <div class="container">
+      <h2 class="section-title">My <span class="grad-text">Skills</span></h2>
+      <p class="section-sub">Tools and technologies I work with</p>
+
+      <div class="skills-grid">
+        <div class="skill-card glass">
+          <div class="skill-icon" style="--c1:#06b6d4;--c2:#3b82f6;">{ }</div>
+          <h3>Programming</h3>
+          <p>Basics of C, C++, Python, and JavaScript. Always learning, always practicing.</p>
+          <div class="tags">
+            <span>C</span><span>C++</span><span>Python</span><span>JavaScript</span>
+          </div>
+        </div>
+        <div class="skill-card glass">
+          <div class="skill-icon" style="--c1:#f59e0b;--c2:#ef4444;">📊</div>
+          <h3>Microsoft Office</h3>
+          <p>Confident with Word, PowerPoint and Excel for academic and professional use.</p>
+          <div class="tags">
+            <span>Word</span><span>PowerPoint</span><span>Excel</span>
+          </div>
+        </div>
+        <div class="skill-card glass">
+          <div class="skill-icon" style="--c1:#22c55e;--c2:#10b981;">&lt;/&gt;</div>
+          <h3>Web (Learning)</h3>
+          <p>Building small websites with HTML, CSS, and basic JavaScript.</p>
+          <div class="tags">
+            <span>HTML5</span><span>CSS3</span><span>JS</span>
+          </div>
+        </div>
+        <div class="skill-card glass">
+          <div class="skill-icon" style="--c1:#a855f7;--c2:#ec4899;">💡</div>
+          <h3>Soft Skills</h3>
+          <p>Quick learner, team player, problem solver, and a strong will to grow.</p>
+          <div class="tags">
+            <span>Communication</span><span>Teamwork</span><span>Adaptability</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="section">
+    <div class="container">
+      <h2 class="section-title">My <span class="grad-text">Education</span></h2>
+      <p class="section-sub">My academic journey so far</p>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="t-dot"></div>
+          <div class="t-card glass">
+            <span class="t-date">2023 – Present</span>
+            <h3>BSc in Computer Science &amp; Engineering</h3>
+            <h4>Southeast University · Batch 65</h4>
+            <p>Currently pursuing my undergraduate degree in CSE. Building strong fundamentals in programming, data structures, and software engineering.</p>
+            <span class="t-id">Student ID: 2023200000090</span>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="t-dot"></div>
+          <div class="t-card glass">
+            <span class="t-date">2019 – 2021</span>
+            <h3>HSC — Higher Secondary Certificate</h3>
+            <h4>Motijheel Govt. Boy's High School · Science</h4>
+            <p>Passed HSC in 2021 with <strong>GPA 5.00</strong> from the Science group.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="t-dot"></div>
+          <div class="t-card glass">
+            <span class="t-date">2016 – 2018</span>
+            <h3>SSC — Secondary School Certificate</h3>
+            <h4>Rajdhani Ideal School and College · Science</h4>
+            <p>Passed SSC in 2018 with <strong>GPA 5.00</strong> from the Science group.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section alt">
+    <div class="container">
+      <h2 class="section-title">Get In <span class="grad-text">Touch</span></h2>
+      <p class="section-sub">Have a project, an idea, or just want to say hi? Let's talk.</p>
+
+      <div class="contact-grid">
+        <div class="contact-card glass">
+          <div class="c-icon">📧</div>
+          <h3>Email</h3>
+          <a href="mailto:fahadabu564@gmail.com">fahadabu564@gmail.com</a>
+          <a href="mailto:fahadabu2158@gmail.com">fahadabu2158@gmail.com</a>
+        </div>
+        <div class="contact-card glass">
+          <div class="c-icon">📱</div>
+          <h3>Phone / WhatsApp</h3>
+          <a href="https://wa.me/8801617860686" target="_blank" rel="noopener">+880 1617-860686 <small>(WhatsApp)</small></a>
+          <a href="tel:+8801983232306">+880 1983-232306</a>
+        </div>
+        <div class="contact-card glass">
+          <div class="c-icon">📍</div>
+          <h3>Location</h3>
+          <p>West Rampura, Dhaka</p>
+          <p>From: Kalgara, Nobinagar, Brahmanbaria</p>
+        </div>
+        <div class="contact-card glass">
+          <div class="c-icon">🌐</div>
+          <h3>Social</h3>
+          <div class="c-socials">
+            <a href="https://www.facebook.com/share/1HSYHNHT77/" target="_blank" rel="noopener">Facebook</a>
+            <a href="https://www.linkedin.com/in/abu-houraira-fahad-225a59381" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://x.com/AbuFaHaD2158" target="_blank" rel="noopener">Twitter / X</a>
+            <a href="https://discord.gg/B5K8umkV" target="_blank" rel="noopener">Discord</a>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form glass" id="contactForm" onsubmit="event.preventDefault(); alert('Thanks! Your message has been noted — please email Fahad directly at fahadabu564@gmail.com.');">
+        <h3>Send a message</h3>
+        <div class="row">
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Your Email" required />
+        </div>
+        <input type="text" placeholder="Subject" required />
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="logo">
+        <span class="logo-bracket">&lt;</span>
+        <span class="logo-text">abuhouraira</span>
+        <span class="logo-bracket">/&gt;</span>
+      </div>
+      <p>© <span id="year"></span> Md Abu Houraira Fahad · Built with ❤</p>
+      <div class="footer-socials">
+        <a href="https://www.facebook.com/share/1HSYHNHT77/" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.linkedin.com/in/abu-houraira-fahad-225a59381" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://x.com/AbuFaHaD2158" target="_blank" rel="noopener">Twitter</a>
+        <a href="https://discord.gg/B5K8umkV" target="_blank" rel="noopener">Discord</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
